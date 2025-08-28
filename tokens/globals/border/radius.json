@@ -1,0 +1,21 @@
+{
+  "border": {
+    "radius": {
+      "xs": {
+        "value": "2px"
+      },
+      "sm": {
+        "value": "6px"
+      },
+      "md": {
+        "value": "10px"
+      },
+      "lg": {
+        "value": "14px"
+      },
+      "xl": {
+        "value": "18px"
+      }
+    }
+  }
+}

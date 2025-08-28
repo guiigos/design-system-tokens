@@ -1,0 +1,15 @@
+{
+  "opacity": {
+    "level": {
+      "intense": {
+        "value": "0.95"
+      },
+      "medium": {
+        "value": "0.50"
+      },
+      "light": {
+        "value": "0.5"
+      }
+    }
+  }
+}

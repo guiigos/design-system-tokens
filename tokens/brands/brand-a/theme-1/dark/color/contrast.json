@@ -1,0 +1,12 @@
+{
+  "contrast": {
+    "color": {
+      "primary": {
+        "value": "black"
+      },
+      "secondary": {
+        "value": "white"
+      }
+    }
+  }
+}

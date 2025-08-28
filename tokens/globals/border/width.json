@@ -1,0 +1,21 @@
+{
+  "border": {
+    "width": {
+      "xs": {
+        "value": "1px"
+      },
+      "sm": {
+        "value": "2px"
+      },
+      "md": {
+        "value": "3px"
+      },
+      "lg": {
+        "value": "4px"
+      },
+      "xl": {
+        "value": "8px"
+      }
+    }
+  }
+}

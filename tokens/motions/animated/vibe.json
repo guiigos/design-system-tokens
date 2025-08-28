@@ -1,0 +1,13 @@
+{
+  "vibe": {
+    "calm": {
+      "value": "cubic-bezier(0.08, 0, 0.05, 1)"
+    },
+    "soft": {
+      "value": "cubic-bezier(0.48, 0, 0.50, 1)"
+    },
+    "energetic": {
+      "value": "cubic-bezier(0.64, 0, 0.95, 1)"
+    }
+  }
+}

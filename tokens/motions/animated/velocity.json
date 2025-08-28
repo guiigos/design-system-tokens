@@ -1,0 +1,13 @@
+{
+  "velocity": {
+    "slow": {
+      "value": "0.300s"
+    },
+    "medium": {
+      "value": "0.200s"
+    },
+    "fast": {
+      "value": "0.100s"
+    }
+  }
+}
